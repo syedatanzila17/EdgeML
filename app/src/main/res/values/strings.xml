@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AutoPlayer</string>
+    <string name="service_desc">AutoPlayer taps and swipes on the screen for you, at the points you place, so it can play games on your behalf. It does not read or collect any of your data.</string>
+</resources>
